@@ -1,0 +1,136 @@
+payment_id,order_id,amount,payment_method
+1,1,291.64,Cash on Delivery
+2,60,6037.02,Bank Transfer
+3,7,616.8,Debit Card
+4,67,374.54,Bank Transfer
+5,81,993.48,Bank Transfer
+6,98,1767.24,Credit Card
+7,27,281.72,Debit Card
+8,37,713.53,Bank Transfer
+9,90,3920.38,Bank Transfer
+10,16,527.36,Credit Card
+11,81,993.48,Cash on Delivery
+12,103,418.28,Debit Card
+13,91,1782.78,Debit Card
+14,40,1740.13,Cash on Delivery
+15,2,1387.48,Cash on Delivery
+16,53,1150.08,Credit Card
+17,29,871.45,Credit Card
+18,60,6037.02,Credit Card
+19,83,835.5,Bank Transfer
+20,92,1137.39,PayPal
+21,66,199.35,PayPal
+22,54,1952.41,Bank Transfer
+23,61,1264.04,Debit Card
+24,59,2290.63,Cash on Delivery
+25,19,484.67,Bank Transfer
+26,25,3349.86,Cash on Delivery
+27,66,199.35,Debit Card
+28,9,363.64,PayPal
+29,99,2446.05,Bank Transfer
+30,44,1236.13,Cash on Delivery
+31,35,2612.27,Credit Card
+32,37,713.53,PayPal
+33,76,928.12,Cash on Delivery
+34,85,2491.54,Bank Transfer
+35,20,3269.61,Bank Transfer
+36,69,559.8,Bank Transfer
+37,45,734.44,PayPal
+38,71,1940.78,Cash on Delivery
+39,49,2183.26,Bank Transfer
+40,42,2849.47,Debit Card
+41,90,3920.38,Debit Card
+42,74,2692.43,Bank Transfer
+43,30,2970.54,Bank Transfer
+44,6,2245.96,PayPal
+45,96,1110.72,Bank Transfer
+46,91,1782.78,Bank Transfer
+47,50,1746.2,Debit Card
+48,64,978.42,Credit Card
+49,17,1276.84,Cash on Delivery
+50,76,928.12,PayPal
+51,13,876.71,Bank Transfer
+52,13,535.43,Bank Transfer
+53,2,1387.48,Debit Card
+54,53,1150.08,Debit Card
+55,10,779.92,Bank Transfer
+56,101,969.82,PayPal
+57,80,2468.23,Bank Transfer
+58,84,2076.78,Credit Card
+59,43,2835.74,Cash on Delivery
+60,49,2183.26,PayPal
+61,81,993.48,Bank Transfer
+62,70,850.54,Credit Card
+63,80,2468.23,Credit Card
+64,31,638.54,PayPal
+65,30,2970.54,Credit Card
+66,56,3116.31,Credit Card
+67,98,1767.24,Credit Card
+68,57,2126.35,Debit Card
+69,89,3840.38,PayPal
+70,4,2192.9,Credit Card
+71,42,2849.47,Credit Card
+72,38,1339.98,PayPal
+73,48,1491.7,Bank Transfer
+74,19,484.67,Debit Card
+75,68,1233.6,Bank Transfer
+76,73,3099.23,Debit Card
+77,22,1045.7,Debit Card
+78,11,343.4,Cash on Delivery
+79,49,2183.26,Cash on Delivery
+80,88,484.81,Debit Card
+81,64,978.42,Cash on Delivery
+82,19,484.67,Debit Card
+83,60,6037.02,PayPal
+84,59,2290.63,PayPal
+85,86,1077.5,Credit Card
+86,103,418.28,Bank Transfer
+87,37,713.53,Cash on Delivery
+88,21,752.08,Credit Card
+89,57,2126.35,PayPal
+90,76,928.12,PayPal
+91,82,252.61,Bank Transfer
+92,89,3840.38,PayPal
+93,59,2290.63,PayPal
+94,26,304.6,Bank Transfer
+95,62,616.53,Credit Card
+96,31,393.74,PayPal
+97,74,2692.43,PayPal
+98,90,3920.38,PayPal
+99,3,978.39,Bank Transfer
+100,36,3237.84,Credit Card
+101,73,3099.23,Credit Card
+102,78,3878.06,Bank Transfer
+103,37,713.53,Debit Card
+104,78,3878.06,PayPal
+105,29,871.45,Debit Card
+106,80,2468.23,PayPal
+107,87,4471.6,Debit Card
+108,81,993.48,Credit Card
+109,81,993.48,Credit Card
+110,40,1740.13,Bank Transfer
+111,5,587.98,Debit Card
+112,12,2031.2,PayPal
+113,42,2849.47,Bank Transfer
+114,23,3223.44,Debit Card
+115,17,1276.84,Cash on Delivery
+116,47,869.08,Cash on Delivery
+117,65,1990.67,PayPal
+118,22,1045.7,PayPal
+119,62,616.53,PayPal
+120,96,1110.72,PayPal
+121,103,418.28,Credit Card
+122,60,6037.02,Credit Card
+123,19,484.67,Debit Card
+124,87,4471.6,Bank Transfer
+125,103,418.28,Cash on Delivery
+126,47,869.08,Credit Card
+127,102,2162.87,Bank Transfer
+128,2,1387.48,PayPal
+129,69,559.8,Credit Card
+130,59,2290.63,PayPal
+131,87,4471.6,PayPal
+132,75,393.4,PayPal
+133,14,141.64,Debit Card
+134,61,1264.04,Credit Card
+135,80,2468.23,Cash on Delivery
